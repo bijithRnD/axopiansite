@@ -386,8 +386,9 @@
     footer ul{list-style:none;display:grid;gap:10px}
     footer a:hover{color:#fff}
     .f-brand{display:flex;align-items:center;gap:12px;margin-bottom:18px}
-    .f-brand .logo-bg{background:#fff;border-radius:12px;padding:6px 8px}
-    .f-brand img{height:34px}
+    .f-brand .logo-bg{display:inline-block;background:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 10px 30px -12px rgba(0,0,0,.5);transition:transform .4s var(--ease)}
+    .f-brand:hover .logo-bg{transform:translateY(-3px)}
+    .f-brand img{width:230px;max-width:100%;height:auto}
     .f-brand b{font-family:var(--serif);font-weight:500;color:#fff;font-size:1.35rem;display:block;line-height:1.1}
     .f-brand small{font-size:.72rem;opacity:.7}
     .social{display:flex;gap:10px;margin-top:20px}
@@ -923,7 +924,7 @@
   <div class="container">
     <div class="f-grid">
       <div>
-        <div class="f-brand"><span class="logo-bg"><img src="Axopian Logo1.png" alt="Axopian logo" /></span><div><b>Axopian Consulting</b><small>Empowering Insight. Driving Innovation.</small></div></div>
+        <a href="#top" class="f-brand" aria-label="Axopian Consulting Private Limited, back to top"><span class="logo-bg"><img src="Axopian Logo1.png" alt="Axopian Consulting Private Limited – Empowering Insight. Driving Innovation." /></span></a>
         <p>IoT hardware and software, hyperscaler cloud, data, AI and DevSecOps, delivered under a single point of accountability.</p>
         <div class="social"><a href="https://wa.me/919447124697" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a><a href="mailto:hello@axopian.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a></div>
       </div>
